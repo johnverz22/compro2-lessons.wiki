@@ -1,3 +1,3 @@
 # COMPRO2
 ## PRELIMS
-[[Using IntelliJ IDEA Community Edition with Maven]]
+1. [[Using IntelliJ IDEA Community Edition with Maven]]
