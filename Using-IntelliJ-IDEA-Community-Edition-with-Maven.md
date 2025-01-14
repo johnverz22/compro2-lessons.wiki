@@ -81,26 +81,12 @@ For example, to add JUnit for testing:
 </dependency>
 ```
 
-### Building and Running Your Project
-
-To build your Maven project:
-
-- Use the terminal within IntelliJ IDEA and run:
-
-```bash
-mvn clean install
-```
-
-This command cleans previous builds and compiles your application.
+### Running Your Project
 
 To run your application:
 
 1. Right-click on the main class (e.g., `App.java`).
 2. Select "Run 'App.main()'".
-
-### Conclusion
-
-Using IntelliJ IDEA with Maven streamlines Java development by providing a robust environment for managing projects effectively. By understanding how to create projects, manage dependencies, and utilize build lifecycles, developers can enhance their productivity significantly.
 
 ### References
 
