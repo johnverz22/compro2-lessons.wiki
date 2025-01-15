@@ -1,6 +1,4 @@
-# WELCOME TO COMPRO2
-
-## PRELIMS
+# PRELIMS
 I. [[Using IntelliJ IDEA Community Edition with Maven]]
 <br>
 II. [[Review of Java Basics]]
