@@ -77,6 +77,12 @@ By the end of this lesson, you will be able to:
 1. After committing, click **Version Control > Push**.
 2. Select the branch and click **Push** to upload changes to GitHub.
 
+#### **3.4. Pull Updates from GitHub**
+1. To fetch updates from remote repository (GitHub), click **Version Control > Update Project...**.
+
+![git_workflow](https://github.com/user-attachments/assets/def5ed47-c006-43b3-9016-b47d43034685)
+
+
 ---
 
 ### 4. **Cloning an Existing GitHub Repository**
