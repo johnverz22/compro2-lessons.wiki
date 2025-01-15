@@ -34,6 +34,8 @@ By the end of this lesson, you will be able to:
 - A cloud platform for hosting Git repositories.
 - Enables online collaboration, issue tracking, and project management.
 
+![git_github](https://github.com/user-attachments/assets/c3ca25a6-a72a-4930-a096-7d452481b964)
+
 ---
 
 ### 2. **Publishing a Project to GitHub in IntelliJ IDEA**
