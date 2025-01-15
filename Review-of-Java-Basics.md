@@ -177,6 +177,184 @@ marks[1] = 85;
 marks[2] = 75;
 ```
 
+---
+
+# Sample Program: Student Grade Program
+
+```java
+
+import java.io.*;
+import java.util.*;
+
+public class Main {
+    // Constants
+    public static final int MIN_GRADE = 50;
+    public static final int MAX_GRADE = 100;
+    public static final String GRADES_FOLDER = "grades/";
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // Data types and variables
+        String studentName;
+        String subjectName;
+        double finalRating;
+        boolean isValid = true;
+
+        try {
+            // Get student details
+            System.out.print("Enter student name: ");
+            studentName = scanner.nextLine();
+
+            System.out.print("Enter subject name: ");
+            subjectName = scanner.nextLine();
+
+            // Array to store term grades
+            double[] termGrades = new double[3];
+            String[] termTitles = {"Prelim", "Midterm", "Finals"};
+
+            // Loop to input grades
+            for (int i = 0; i < 3; i++) {
+                System.out.printf("Enter grade for %s: ", termTitles[i]);
+                termGrades[i] = Double.parseDouble(scanner.nextLine());
+
+                // Conditional to validate grades
+                if (termGrades[i] < MIN_GRADE || termGrades[i] > MAX_GRADE) {
+                    System.out.println("Invalid grade! Grades must be between " + MIN_GRADE + " and " + MAX_GRADE);
+                    isValid = false;
+                    break;
+                }
+
+            }
+
+            if (isValid) {
+                // Calculate final rating
+                finalRating = getFinalRating(termGrades);
+
+                // String manipulation
+                String result = String.format("""
+                        Student Name: %s
+                        Subject: %s
+                        Prelim: %.2f
+                        Midterm: %.2f
+                        Final: %.2f
+                        Final Rating: %.2f
+                        Status: %s""",
+                        studentName, subjectName, termGrades[0], termGrades[1], termGrades[2],
+                        finalRating, isPassed(finalRating));
+
+
+                // Display results
+                System.out.println("\nGrade Computation Results:");
+                System.out.println("-------------------------");
+                System.out.println(result);
+
+
+                // Write to file
+                String fileName = generateFileName(studentName);
+                writeToFile(fileName, result);
+                System.out.println("\nRecord saved to file: " + fileName);
+
+                // Read and display files
+                System.out.println("\nSaved Record:");
+                readAllFilesInFolder();
+            }
+
+        } catch (NumberFormatException e) {
+            System.out.println("Error: Please enter valid numbers!");
+        } catch (IOException e) {
+            System.out.println("Error handling file: " + e.getMessage());
+        } finally {
+            scanner.close();
+        }
+    }
+
+   /**
+     * Generates a file name for the student's grade record.
+     * The file name is constructed using the last name and the first letter of the first name.
+     *
+     * @param studentName the full name of the student
+     * @return the generated file name in the format "grades/LastName_grades.txt"
+     */
+    public static String generateFileName(String studentName) {
+        return GRADES_FOLDER + studentName.substring(studentName.lastIndexOf(" ") + 1) + studentName.charAt(0) + "_grades.txt";
+    }
+
+
+    /**
+     * Calculates the final rating based on the term grades.
+     *
+     * @param termGrades an array of double values representing the grades for Prelim, Midterm, and Final terms
+     * @return the calculated final rating as a double
+     */
+    public static double getFinalRating(double[] termGrades) {
+        return termGrades[0] * 0.3 + termGrades[1] * 0.3 + termGrades[2] * 0.4;
+    }
+
+    /**
+     * Determines if the student passed or failed based on the final rating.
+     *
+     * @param finalRating the final rating of the student
+     * @return "PASSED" if the final rating is greater than or equal to 75, otherwise "FAILED"
+     */
+    public static String isPassed(double finalRating) {
+        if (finalRating < 75)
+            return "FAILED";
+
+        return "PASSED";
+    }
+
+    /**
+     * Writes the content to a file.
+     *
+     * @param fileName the name of the file to write to
+     * @param content  the content to write to the file
+     * @throws IOException if an I/O error occurs
+     */
+    private static void writeToFile(String fileName, String content) throws IOException {
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName, false))) {
+            writer.write(content);
+        }
+    }
+
+    /**
+     * Reads all files in the grades folder and displays their content.
+     *
+     * @throws IOException if an I/O error occurs
+     */
+    private static void readAllFilesInFolder() throws IOException {
+        File folder = new File(GRADES_FOLDER);
+        File[] listOfFiles = folder.listFiles();
+
+        if (listOfFiles != null) {
+            for (File file : listOfFiles) {
+                if (file.isFile()) {
+                    System.out.println("-------------------------");
+                    readFromFile(file);
+                }
+            }
+        } else {
+            System.out.println("The folder is empty or does not exist.");
+        }
+    }
+
+    /**
+     * Reads the content of a file and displays it.
+     *
+     * @param file the file to read
+     * @throws IOException if an I/O error occurs
+     */
+    private static void readFromFile(File file) throws IOException {
+        try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                System.out.println(line);
+            }
+        }
+    }
+}
+```
+
 ### References
 
 - [Java Data Types - W3Schools](https://www.w3schools.com/java/java_data_types.asp)
