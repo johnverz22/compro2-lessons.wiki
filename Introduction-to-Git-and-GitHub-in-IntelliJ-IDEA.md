@@ -33,10 +33,13 @@ Git is a powerful version control system that tracks changes to your code and ma
 
 ### 3. **Basic Git Workflow in IntelliJ IDEA**
 
-#### **3.1. Initialize a Git Repository**
+#### **3.1. Publish on GitHub**
 1. Open your project in IntelliJ IDEA.
-2. Go to `VCS > Enable Version Control Integration`.
-3. Select **Git** and click `OK`.
+2. On the title bar, click `Version Control > Share Project On > GitHub`.
+<img width="1361" alt="image" src="https://github.com/user-attachments/assets/26e1cdc1-e639-4cf2-8537-2155aae74ae6" />
+3. Uncheck `Private`. For first-time connecting to GitHub, click `Add account > Login via GitHub...`.
+4. A browser window or tab will open. Click `Authorize in GitHub`. Sign in your GitHub account and grant permission to connect account in IntelliJ.
+5. Go back to IntelliJ IDEA window then click `Share`.
    - IntelliJ IDEA initializes a Git repository in your project directory.
 
 #### **3.2. Track Changes**
