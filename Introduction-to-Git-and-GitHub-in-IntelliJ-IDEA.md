@@ -37,9 +37,9 @@ Git is a powerful version control system that tracks changes to your code and ma
 1. Open your project in IntelliJ IDEA.
 2. On the title bar, click `Version Control > Share Project On > GitHub`.
 <img width="1361" alt="image" src="https://github.com/user-attachments/assets/26e1cdc1-e639-4cf2-8537-2155aae74ae6" />
-3. Uncheck `Private`. For first-time connecting to GitHub, click `Add account > Login via GitHub...`.
-![image](https://github.com/user-attachments/assets/b2f1d9ca-6dd7-428e-b2b5-1bda334bf0ea)
-4. A browser window or tab will open. Click `Authorize in GitHub`. Sign in your GitHub account and grant permission to connect account in IntelliJ.
+3. Uncheck `Private`. For first-time connecting to GitHub, click `Add account > Login via GitHub...`. <br>
+![image](https://github.com/user-attachments/assets/b2f1d9ca-6dd7-428e-b2b5-1bda334bf0ea) <br>
+4. A browser window or tab will open. Click `Authorize in GitHub`. Sign in your GitHub account and grant permission to connect account in IntelliJ. <br>
 5. Go back to IntelliJ IDEA window then click `Share`.
    - IntelliJ IDEA initializes a Git repository in your project directory.
 
