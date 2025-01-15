@@ -179,6 +179,73 @@ marks[2] = 75;
 
 ---
 
+### Try-Catch Exceptions
+
+In Java, exceptions are unexpected events that occur during the execution of a program and can disrupt its normal flow. The `try-catch` block is used to handle these exceptions and prevent the program from crashing.
+
+Example:
+
+```java
+try {
+    int result = 10 / 0; // This will cause an ArithmeticException
+    System.out.println("Result: " + result);
+} catch (ArithmeticException e) {
+    System.out.println("Cannot divide by zero! " + e.getMessage());
+} finally {
+    System.out.println("Execution completed.");
+}
+```
+
+### File Writing
+
+You can write data to a file in Java using the `FileWriter` class. Always remember to handle exceptions like `IOException` during file operations.
+
+Example:
+
+```java
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class FileWriteExample {
+    public static void main(String[] args) {
+        try (FileWriter writer = new FileWriter("output.txt")) {
+            writer.write("Hello, World!");
+            writer.write("\nThis is a file writing example.");
+            System.out.println("Data successfully written to file.");
+        } catch (IOException e) {
+            System.out.println("An error occurred while writing to the file: " + e.getMessage());
+        }
+    }
+}
+```
+
+### File Reading
+
+Reading data from a file can be done using the `FileReader` class or other utilities like `BufferedReader`.
+
+Example:
+
+```java
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+
+public class FileReadExample {
+    public static void main(String[] args) {
+        try (BufferedReader reader = new BufferedReader(new FileReader("output.txt"))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                System.out.println(line);
+            }
+        } catch (IOException e) {
+            System.out.println("An error occurred while reading the file: " + e.getMessage());
+        }
+    }
+}
+```
+
+---
+
 # Sample Program: Student Grade Program
 
 ```java
