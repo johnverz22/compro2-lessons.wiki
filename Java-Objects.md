@@ -8,7 +8,8 @@ An **object** is an instance of a **class**. It represents a real-world entity w
 ### **Example**
 Think of a **Car** as an object:
 - **State**: Color, model, speed.
-- **Behavior**: Accelerate, brake, honk.
+- **Behavior**: Start, accelerate, brake, honk.
+![YT covers-3](https://github.com/user-attachments/assets/e9d6dd9e-ad7b-405a-a785-37c5ff9c2233)
 
 ---
 
