@@ -7,6 +7,7 @@ Data structures help organize and store data efficiently. In Java, different str
 - Write optimized and scalable code
 
 ## 1. Arrays
+![Arrays](https://media.geeksforgeeks.org/wp-content/uploads/Arrays1.png)
 ### Definition:
 An array is a fixed-size collection of elements of the same data type.
 
@@ -55,6 +56,7 @@ System.out.println(names.get(1)); // Outputs Bob
 - Remove an element and print the remaining list.
 
 ## 3. LinkedList
+![LinkedList](https://media.geeksforgeeks.org/wp-content/uploads/20240809123741/Insertion-at-the-End-in-Doubly-Linked-List-copy.webp)
 ### Definition:
 A data structure where elements (nodes) are linked using pointers.
 
@@ -82,6 +84,7 @@ System.out.println(list.get(0)); // Outputs 5
 - Remove the first element and print the updated list.
 
 ## 4. HashMap
+![Hashmap](https://javatutorial.net/wp-content/uploads/2017/09/java-initialize-hashmap.png)
 ### Definition:
 A key-value pair data structure for fast lookups.
 
@@ -109,6 +112,7 @@ System.out.println(map.get("Alice")); // Outputs 25
 - Remove an entry and check if the key still exists.
 
 ## 5. Stack
+![StackVsQueue](https://i0.wp.com/www.dineshonjava.com/wp-content/uploads/2017/01/stack-queue.png?w=728&ssl=1)
 ### Definition:
 A last-in, first-out (LIFO) structure used for managing data in a reversed order.
 
