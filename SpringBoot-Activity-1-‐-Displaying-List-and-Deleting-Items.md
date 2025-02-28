@@ -3,7 +3,7 @@
 ## 1. Setup a Spring Boot Project
 - Create a new Spring Boot project using Spring Initializr (https://start.spring.io/).
 - Select **Spring Web** and **Thymeleaf** dependencies.
-- Generate and download the project, then open it in your IDE (IntelliJ IDEA, VS Code, or Eclipse).
+- Generate and download the project, then open it in your IDE (IntelliJ IDEA).
 
 ---
 
