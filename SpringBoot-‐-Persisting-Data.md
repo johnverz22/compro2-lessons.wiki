@@ -152,5 +152,3 @@ public class HomeController {
 - **Data is stored between application restarts.**
 - **Read/Write operations** allow storing and retrieving student records.
 - **Controller interacts with the service** instead of managing data directly.
-
-This guide sets up basic file-based persistence. You can later switch to a **database** like MySQL or PostgreSQL for better scalability!
