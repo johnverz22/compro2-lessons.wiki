@@ -2,8 +2,12 @@
 This guide explains how to **display** a list of students and implement the **delete** operation in a Spring Boot application using Thymeleaf.
 
 ---
+## 1. Setup a Spring Boot Project
+- Create a new Spring Boot project using Spring Initializr (https://start.spring.io/).
+- Select Spring Web and Thymeleaf dependencies.
+- Generate and download the project, then open it in your IDE (IntelliJ IDEA).
 
-## 1. Setting Up the `Student` Model
+## 2. Setting Up the `Student` Model
 The `Student` class represents the student entity.
 
 ```java
@@ -33,7 +37,7 @@ public class Student {
 
 ---
 
-## 2. Implementing `HomeController`
+## 3. Implementing `HomeController`
 The controller handles student retrieval and deletion.
 
 ### **Initialize the Student List**
@@ -69,7 +73,7 @@ public class HomeController {
 
 ---
 
-## 3. Creating the Frontend Views
+## 4. Creating the Frontend Views
 
 ### **Student List (`index.html`)**
 ```html
@@ -93,7 +97,7 @@ public class HomeController {
 
 ---
 
-## 4. Running the Application
+## 5. Running the Application
 - Start the Spring Boot application in your IDE.
 - Open a browser and go to `http://localhost:8080/`.
 - View the list of students.
