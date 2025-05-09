@@ -1,14 +1,3 @@
-# Beginner's Guide to Master Layouts and Reusable Components in Spring Boot with Thymeleaf
-
-## Table of Contents
-1. [[Introduction](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#introduction)](#introduction)
-2. [[Creating a Master Layout](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#creating-a-master-layout)](#creating-a-master-layout)
-3. [[Using the Master Layout](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#using-the-master-layout)](#using-the-master-layout)
-4. [[Creating Reusable Components](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#creating-reusable-components)](#creating-reusable-components)
-5. [[Passing Data to Layouts and Components](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#passing-data-to-layouts-and-components)](#passing-data-to-layouts-and-components)
-6. [[Best Practices](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#best-practices)](#best-practices)
-7. [[Troubleshooting](https://github.com/johnverz22/compro2-lessons/wiki/Spring-Boot%3A-Reusable-Thymeleaf-Components-and-Layouts/_edit#troubleshooting)](#troubleshooting)
-
 ## Introduction
 
 Thymeleaf is a modern server-side Java template engine for web applications that works seamlessly with Spring Boot. This guide will help beginners understand how to implement master layouts and reusable components without relying on external dialects or complex configurations.
@@ -499,5 +488,3 @@ And in your products.html:
      spring.thymeleaf.cache=false
      logging.level.org.thymeleaf=DEBUG
      ```
-
-Remember, the browser's developer tools are your friend! Use them to inspect the rendered HTML and check for any issues.
